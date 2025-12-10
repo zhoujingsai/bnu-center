@@ -167,7 +167,7 @@ const Cases = () => {
                 <div className="absolute inset-0 p-8 flex flex-col justify-end">
                   <div className="flex items-center gap-4 mb-6">
                     <div className="w-12 h-12 rounded-xl border border-white/20 bg-white/10 backdrop-blur-sm flex items-center justify-center shadow-lg">
-                      <card.icon className="w-6 h-6 text-white" />
+                      {card.icon && <card.icon className="w-6 h-6 text-white" />}
                     </div>
                     <h3 className="text-3xl font-bold text-white">
                       {card.title}

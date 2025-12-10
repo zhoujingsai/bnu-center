@@ -5,7 +5,7 @@ import History from "./components/History";
 import Services from "./components/Services";
 import KeyProjects from "./components/KeyProjects";
 import Cases from "./components/Cases";
-import Contact from "./components/Contact";
+// import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
 function App() {
