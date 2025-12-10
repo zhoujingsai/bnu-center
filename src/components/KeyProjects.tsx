@@ -84,7 +84,7 @@ const KeyProjects = () => {
               key={project.id}
               layout
               onClick={() => setActiveId(project.id)}
-              className={`relative rounded-xl overflow-hidden cursor-pointer transition-all duration-500 ease-out ${
+              className={`relative rounded-xl overflow-hidden cursor-pointer ${
                 activeId === project.id
                   ? "lg:flex-[3] flex-[2]"
                   : "lg:flex-[1] flex-[1]"
@@ -119,7 +119,7 @@ const KeyProjects = () => {
                     <project.icon className="w-6 h-6" />
                   </div>
                   <div
-                    className={`w-10 h-10 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center text-white transition-opacity duration-300 ${
+                    className={`w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white transition-opacity duration-300 ${
                       activeId === project.id ? "opacity-100" : "opacity-0"
                     }`}
                   >
@@ -138,7 +138,7 @@ const KeyProjects = () => {
                     {project.tags.map((tag, idx) => (
                       <span
                         key={idx}
-                        className="px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-xs text-white font-medium border border-white/10"
+                        className="px-3 py-1 rounded-full bg-white/20 text-xs text-white font-medium border border-white/10"
                       >
                         {tag}
                       </span>

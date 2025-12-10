@@ -40,7 +40,10 @@ const Services = () => {
   // Mobile horizontal scroll transform
   // We want the cards to slide horizontally as we scroll vertically
   // The container will be tall (e.g. 300vh) to allow for scroll distance
-  const x = useTransform(scrollYProgress, [0, 1], mobileXRange);
+  // Use a less aggressive spring to smooth out the scroll
+  const x = useTransform(scrollYProgress, [0, 1], mobileXRange, {
+    clamp: false,
+  });
 
   const services = [
     {
@@ -137,7 +140,7 @@ const Services = () => {
           <motion.div
             ref={mobileContentRef}
             style={{ x }}
-            className="flex gap-6 px-6 w-max"
+            className="flex gap-6 px-6 w-max will-change-transform"
           >
             {services.map((service) => (
               <div
